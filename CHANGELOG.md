@@ -3,6 +3,14 @@
 [Emiel Kollof]
 * Add `terminal` layout set: compact 60%-style layout for small UMPC/tablet touchscreens (GPD Pocket), traditional ISO-like arrangement with modifiers, arrows and shifted punctuation on the primary layer; identical primary layer for portrait and landscape
 
+# v0.21.1 - 2026-12-11
+
+[Willow Barraco]
+* Unlatch pressed key when locking the screen
+
+[Maarten van Gompel]
+* Link to contributor guidelines and remove clang-f
+
 # v0.21 - 2026-10-27
 
 [Willow Barraco]
